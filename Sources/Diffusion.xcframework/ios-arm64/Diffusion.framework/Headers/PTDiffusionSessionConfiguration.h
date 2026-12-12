@@ -222,6 +222,9 @@ NS_ASSUME_NONNULL_BEGIN
  If the outbound message queue fills, sending a message will cause the session
  to close with an error.
 
+ On reconnection, the messages the server did not receive and those sent while
+ the session was disconnected are written past this limit; new sends keep it.
+
  @see defaultMaximumQueueSize
 
  @since 6.0
@@ -431,6 +434,9 @@ NS_ASSUME_NONNULL_BEGIN
 
  If the outbound message queue fills, sending a message will cause the session
  to close with an error.
+
+ On reconnection, the messages the server did not receive and those sent while
+ the session was disconnected are written past this limit; new sends keep it.
 
  @see defaultMaximumQueueSize
 

@@ -530,11 +530,11 @@
 		</data>
 		<key>Headers/PTDiffusionSession.h</key>
 		<data>
-		arLiP+rqnQK5/ry2ZlMtUyowZLI=
+		gO4JCYilRZ17Il59sN/+4B/G1eI=
 		</data>
 		<key>Headers/PTDiffusionSessionConfiguration.h</key>
 		<data>
-		3Xx6l7j7qVETK/rTAt/ZU9A2Rww=
+		Emz7GLj9pdl2VftreYHkIZYkmY0=
 		</data>
 		<key>Headers/PTDiffusionSessionError.h</key>
 		<data>
@@ -802,7 +802,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		LwZkyvOMaf5IADLivIXBfzwkzt4=
+		4pAvKbkGHKn5slEMUQbQRiP6v1U=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -1736,14 +1736,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XXAr3PlQN31uXNFQvOLsiHlCUBQIF9osct05YjUaRXM=
+			KnwnOJNdYVM8J8hqh581pvAhzQTCdNutKR88W9fMqOw=
 			</data>
 		</dict>
 		<key>Headers/PTDiffusionSessionConfiguration.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PIDZJjEyKuduenjjQQtsKkDJ31sqv2IZfCef6X8K3rU=
+			QFLZHEi/C5Bdz0QNnxQoEaNr5Zo8iKgFcAVyv4XjmGA=
 			</data>
 		</dict>
 		<key>Headers/PTDiffusionSessionError.h</key>
